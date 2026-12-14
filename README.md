@@ -1,21 +1,21 @@
-# 99 Problemas de Lisp
+# 99 Lisp Problems
 
 <p align="center">
   <img alt="Scheme" src="https://img.shields.io/badge/Scheme-9F1D20?style=plastic&logo=racket&logoColor=white">
   <img alt="Prolog" src="https://img.shields.io/badge/-Prolog-CA4245?style=plastic">
   <img alt="Erlang" src="https://img.shields.io/badge/Erlang-A90533?style=plastic&logo=erlang&logoColor=white">
-  <a href="LICENSE"><img alt="Licencia GPL-3.0" src="https://img.shields.io/github/license/tonys183/99LISP-SolucionProblemas?style=plastic&label=Licencia&logo=opensourceinitiative&logoColor=white"></a>
+  <a href="LICENSE"><img alt="GPL-3.0 License" src="https://img.shields.io/github/license/tonys183/99LISP-SolucionProblemas?style=plastic&label=License&logo=opensourceinitiative&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="#ejercicios">Ejercicios</a>
+  <a href="#exercises">Exercises</a>
 </p>
 
-Soluciones a ejercicios de [L-99: Ninety-Nine Lisp Problems](https://www.ic.unicamp.br/~meidanis/courses/problemas-lisp/L-99_Ninety-Nine_Lisp_Problems.html), desarrolladas en Scheme, Prolog y Erlang.
+Solutions to exercises from [L-99: Ninety-Nine Lisp Problems](https://www.ic.unicamp.br/~meidanis/courses/problemas-lisp/L-99_Ninety-Nine_Lisp_Problems.html), developed in Scheme, Prolog, and Erlang.
 
-## Ejercicios
+## Exercises
 
-El repositorio reúne ejercicios de manejo de listas, recursividad, operaciones aritméticas y árboles, organizados en carpetas según el lenguaje utilizado:
+The repository brings together exercises on list manipulation, recursion, arithmetic operations, and trees, organized into folders by the language used:
 
 - [Scheme](scheme/).
 - [Prolog](prolog/).
